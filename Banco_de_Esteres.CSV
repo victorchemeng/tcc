@@ -1,0 +1,83 @@
+ID_Comp,Nome_Ingles,Nome_Alternativo,Formula,Acronimo,MM,Tb,Tc,Pc,Fator_Acentrico
+1,methyl hexanoate,methyl caproate,C7H14O2,ME-C6:0,130.18,423.30,612,28.8,0.4769
+2,methyl heptanoate,methyl enanthate,C8H16O2,ME-C7:0,144.21,445.29,626,25.3,0.5204
+3,methyl octanoate,methyl caprylate,C9H18O2,ME-C8:0,158.24,465.91,646,23.4,0.5635
+4,methyl nonanoate,methyl pelargonate,C10H20O2,ME-C9:0,172.26,486.75,665,20.6,0.6064
+5,methyl decanoate,methyl caprate,C11H22O2,ME-C10:0,186.29,498.94,675,19.3,0.6488
+6,methyl undecanoate,,C12H24O2,ME-C11:0,200.32,523.39,694,17.5,0.6909
+7,methyl dodecanoate,methyl laurate,C13H26O2,ME-C12:0,214.34,535.15,709,15.2,0.7326
+8,methyl tridecanoate,,C14H28O2,ME-C13:0,228.37,554.32,722.93,15.29,0.7738
+9,methyl tetradecanoate,methyl myristate,C15H30O2,ME-C14:0,242.40,568.15,730,13.2,0.8146
+10,methyl cis-9-tetradecenoate,methyl myristoleate,C15H28O2,ME-C14:1,240.38,574.22,740.20,14.78,0.7998
+11,methyl pentadecanoate,,C16H32O2,ME-C15:0,256.42,584.12,748.50,13.23,0.8549
+12,methyl cis-10-pentadecenoate,,C16H30O2,ME-C15:1,254.41,588.39,752.42,13.75,0.8403
+13,methyl hexadecanoate,methyl palmitate,C17H34O2,ME-C16:0,270.45,595.15,760,11.7,0.8948
+14,methyl cis-9-hexadecenoate,methyl palmitoleate,C17H32O2,ME-C16:1,268.43,601.65,764.03,12.82,0.8803
+15,methyl heptadecanoate,methyl margarate,C18H36O2,ME-C17:0,284.48,610.30,771.53,11.56,0.9343
+16,methyl cis-10-heptadecenoate,,C18H34O2,ME-C17:1,282.46,614.01,775.08,11.98,0.9200
+17,methyl octadecanoate,methyl stearate,C19H38O2,ME-C18:0,298.50,625.15,785,10.8,0.9733
+18,methyl cis-9-octadecenoate,methyl oleate,C19H36O2,ME-C18:1,296.49,620.65,777,12.1,0.9591
+19,methyl (9Z.12R)-12-hydroxyoctadec-9-enoate,methyl ricinoleate,C19H36O3,ME-C18:1.OH,312.49,658.44,813.34,12.01,1.1031
+20,methyl 9-cis.12-cis-octadecadienoate,methyl linoleate,C19H34O2,ME-C18:2,294.47,619.15,778,12.4,0.9449
+21,methyl 9-cis.12-cis.15-cis-octadecatrienoate,methyl linolenate,C19H32O2,ME-C18:3,292.46,620.15,779,14.4,0.9307
+22,methyl 6-cis.9-cis.12-cis.15-cis-octadecatetraenoate ,methyl stearidonate,C19H30O2,ME-C18:4,290.44,636.45,795.51,12.49,0.9163
+23,methyl nonadecanoate,,C20H40O2,ME-C19:0,312.53,633.76,792.47,10.19,1.0118
+24,methyl cis-10-nonadecenoate,,C20H38O2,ME-C19:1,310.51,637.33,795.72,10.53,0.9978
+25,methyl 10-cis.13-cis-nonadecadienoate,,C20H36O2,ME-C19:2,308.50,640.91,798.91,10.90,0.9838
+26,methyl eicosanoate,methyl arachidate,C21H42O2,ME-C20:0,326.56,642.15,802.27,9.59,1.0499
+27,methyl cis-11-eicosenoate,methyl gadoleate,C21H40O2,ME-C20:1,324.54,648.94,805.38,9.91,1.0361
+28,methyl 11-cis.14-cis-eicosadienoate,,C21H38O2,ME-C20:2,322.53,652.51,808.45,10.24,1.0222
+29,methyl 8-cis.11-cis.14-cis-eicosatrienoate,,C21H36O2,ME-C20:3,320.51,656.09,811.48,10.59,1.0083
+30,methyl 5-cis.8-cis.11-cis.14-cis-eicosatetraenoate,methyl arachidonate,C21H34O2,ME-C20:4,318.49,659.66,814.47,10.96,0.9943
+31,methyl heneicosanoate,,C22H44O2,ME-C21:0,340.58,656.97,811.67,9.05,1.0876
+32,methyl docosanoate,methyl behenate,C23H46O2,ME-C22:0,354.61,666.15,820.71,8.54,1.1249
+33,methyl cis-13-docosenoate,methyl erucate,C23H44O2,ME-C22:1,352.59,666.15,817,9.6,1.1114
+34,methyl 13-cis.16-cis-docosadienoate,,C23H42O2,ME-C22:2,350.58,675.72,826.42,9.09,1.0978
+35,methyl tricosanoate,,C24H48O2,ME-C23:0,368.64,680.18,829.40,8.08,1.1617
+36,methyl cis-14-tricosenoate,,C24H46O2,ME-C23:1,366.62,683.75,832.17,8.33,1.1483
+37,methyl tetracosanoate,methyl lignocerate,C25H50O2,ME-C24:0,382.66,691.78,837.78,7.66,1.1981
+38,methyl cis-15-tetracosenoate,methyl nervonate,C25H48O2,ME-C24:1,380.65,695.35,840.45,7.89,1.1849
+39,methyl pentacosanoate,,C26H52O2,ME-C25:0,396.69,703.38,845.87,7.27,1.2341
+40,methyl hexacosanoate,methyl cerotate,C27H54O2,ME-C26:0,410.72,714.99,853.68,6.91,1.2697
+41,ethyl hexanoate,ethyl caproate,C8H16O2,EE-C6:0,144.21,440.38,615.2,25.3,0.5204
+42,ethyl heptanoate,ethyl enanthate,C9H18O2,EE-C7:0,158.24,460.64,635.0,23.6,0.5635
+43,ethyl octanoate,ethyl caprylate,C10H20O2,EE-C8:0,172.26,479.76,655,21.6,0.6064
+44,ethyl nonanoate,ethyl pelargonate,C11H22O2,EE-C9:0,186.29,499.75,669.04,18.89,0.6488
+45,ethyl decanoate,ethyl caprate,C12H24O2,EE-C10:0,200.32,515.95,687,17.4,0.6909
+46,ethyl undecanoate,,C13H26O2,EE-C11:0,214.34,534.15,701,15.2,0.7326
+47,ethyl dodecanoate,ethyl laurate,C14H28O2,EE-C12:0,228.37,547.48,718,13.7,0.7738
+48,ethyl tridecanoate,,C15H30O2,EE-C13:0,242.40,566.46,728.12,13.91,0.8146
+49,ethyl tetradecanoate,ethyl myristate,C16H32O2,EE-C14:0,256.42,581.95,740,12.7,0.8549
+50,ethyl cis-9-tetradecenoate,ethyl myristoleate,C16H30O2,EE-C14:1,254.41,582.58,744.76,13.39,0.8403
+51,ethyl pentadecanoate,,C17H34O2,EE-C15:0,270.45,595.56,753.12,12.13,0.8948
+52,ethyl cis-9-pentadecenoate,,C17H32O2,EE-C15:1,268.43,596.78,756.77,12.50,0.8803
+53,ethyl hexadecanoate,ethyl palmitate,C18H36O2,EE-C16:0,284.48,609.25,767,11.5,0.9343
+54,ethyl cis-9-hexadecenoate,ethyl palmitoleate,C18H34O2,EE-C16:1,282.46,610.42,768.23,11.70,0.9200
+55,ethyl heptadecanoate,ethyl margarate,C19H38O2,EE-C17:0,298.50,622.43,775.89,10.67,0.9733
+56,ethyl cis-10-heptadecenoate,,C19H36O2,EE-C17:1,296.49,623.55,779.21,10.98,0.9591
+57,ethyl octadecanoate,ethyl stearate,C20H40O2,EE-C18:0,312.53,635.12,786.56,10.04,1.0118
+58,ethyl cis-9-octadecenoate,ethyl oleate,C20H38O2,EE-C18:1,310.51,636.21,789.73,10.32,0.9978
+59,ethyl (9Z.12R)-12-hydroxyoctadec-9-enoate,ethyl ricinoleate,C20H38O3,EE-C18:1.OH,326.51,672.81,836.39,10.81,1.1402
+60,ethyl 9-cis.12-cis-octadecadienoate,ethyl linoleate,C20H36O2,EE-C18:2,308.50,637.29,792.95,10.61,0.9838
+61,ethyl 9-cis.12-cis.15-cis-octadecatrienoate,ethyl linolenate,C20H34O2,EE-C18:3,306.48,638.36,796.22,10.91,0.9697
+62,ethyl 6-cis.9-cis.12-cis.15-cis-octadecatetraenoate ,ethyl stearidonate,C20H32O2,EE-C18:4,304.47,639.44,799.54,11.23,0.9555
+63,ethyl nonadecanoate,,C21H42O2,EE-C19:0,326.56,647.36,796.80,9.46,1.0499
+64,ethyl cis-10-nonadecenoate,,C21H40O2,EE-C19:1,324.54,648.41,799.84,9.72,1.0361
+65,ethyl 10-cis.13-cis-nonadecadienoate,,C21H38O2,EE-C19:2,322.53,649.45,802.92,9.98,1.0222
+66,ethyl eicosanoate,ethyl arachidate,C22H44O2,EE-C20:0,340.58,659.19,806.66,8.93,1.0876
+67,ethyl cis-11-eicosenoate,ethyl gadoleate,C22H42O2,EE-C20:1,338.57,660.20,809.57,9.17,1.0740
+68,,,C22H42O3,EE-C20:1.OH,354.57,694.45,852.67,9.58,1.2131
+69,ethyl 11-cis.14-cis-eicosadienoate,,C22H40O2,EE-C20:2,336.55,661.21,812.51,9.41,1.0602
+70,ethyl 8-cis.11-cis.14-cis-eicosatrienoate,,C22H38O2,EE-C20:3,334.54,662.21,815.50,9.66,1.0465
+71,ethyl 5-cis.8-cis.11-cis.14-cis-eicosatetraenoate,ethyl arachidonate,C22H36O2,EE-C20:4,332.52,663.22,818.54,9.93,1.0326
+72,ethyl heneicosanoate,,C23H46O2,EE-C21:0,354.61,670.62,816.15,8.45,1.1249
+73,ethyl docosanoate,ethyl behenate,C24H48O2,EE-C22:0,368.64,681.68,825.31,8.00,1.1617
+74,ethyl cis-13-docosenoate,ethyl erucate,C24H46O2,EE-C22:1,366.62,682.62,827.99,8.20,1.1483
+75,ethyl 13-cis.16-cis-docosadienoate,,C24H44O2,EE-C22:2,364.61,683.57,830.70,8.40,1.1349
+76,ethyl tricosanoate,,C25H50O2,EE-C23:0,382.66,692.39,834.15,7.58,1.1981
+77,ethyl cis-14-tricosenoate,,C25H48O2,EE-C23:1,380.65,693.31,836.73,7.77,1.1849
+78,ethyl tetracosanoate,ethyl lignocerate,C26H52O2,EE-C24:0,396.69,702.77,842.71,7.20,1.2341
+79,ethyl cis-15-tetracosenoate,ethyl nervonate,C26H50O2,EE-C24:1,394.67,703.66,845.19,7.37,1.2210
+80,,,C26H48O2,EE-C24:2,392.66,704.55,847.69,7.55,1.2079
+81,ethyl pentacosanoate,,C27H54O2,EE-C25:0,410.72,712.84,850.99,6.85,1.2697
+82,ethyl hexacosanoate,ethyl cerotate,C28H56O2,EE-C26:0,424.74,722.63,859.02,6.52,1.3049
